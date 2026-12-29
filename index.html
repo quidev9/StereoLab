@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17181e">
+<title>StereoLab — редактор стереограмм</title>
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="logo.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="brand"><img src="logo.svg" alt=""><b>StereoLab</b></div>
+<button id="file">Файл <i data-i="ChevronDown"></i></button>
+<span class="sep"></span>
+<button id="undo" title="Отменить (Ctrl+Z)"><i data-i="Undo2"></i></button>
+<button id="redo" title="Повторить (Ctrl+Y)"><i data-i="Redo2"></i></button>
+<button id="title" title="Переименовать проект"><span id="name"></span><i data-i="Pencil"></i></button>
+<div class="spacer"></div>
+<button id="gallery" title="Галерея"><i data-i="LayoutGrid"></i><span>Галерея</span></button>
+<button id="learn" title="Обучение"><i data-i="GraduationCap"></i><span>Обучение</span></button>
+<span class="sep"></span>
+<button id="theme" title="Сменить тему"><i data-i="Sun"></i></button>
+<button id="export" class="primary" title="Экспорт"><i data-i="Download"></i><span>Экспорт</span></button>
+</header>
+<main>
+<nav id="tools"></nav>
+<section id="workspace">
+<div id="modes" class="segment"></div>
+<div id="stage">
+<div id="frame"><canvas id="screen"></canvas><div id="marks"></div></div>
+</div>
+<div id="brushbar" class="floating" hidden></div>
+<div id="foot">
+<button id="miniStereo" title="Посмотреть стереограмму" hidden></button>
+<button id="how"><i data-i="CircleHelp"></i><span>Как смотреть?</span></button>
+<div id="zoom" class="floating">
+<button id="minus" title="Уменьшить"><i data-i="Minus"></i></button>
+<button id="fit" title="По размеру окна">100%</button>
+<button id="plus" title="Увеличить"><i data-i="Plus"></i></button>
+<span class="sep"></span>
+<button id="full" title="Во весь экран (F)"><i data-i="Maximize"></i></button>
+</div>
+<button id="resolution" title="Разрешение экспорта"></button>
+</div>
+<button id="exitFull" title="Выйти из полноэкранного режима"><i data-i="Minimize2"></i></button>
+</section>
+<aside id="side"></aside>
+</main>
+<div id="mobileBar"><button id="params"><i data-i="SlidersHorizontal"></i>Параметры</button><button id="mobileTex"><i data-i="Palette"></i>Текстура</button><button id="mobileLayers"><i data-i="Layers"></i>Слои</button></div>
+<div id="popup" hidden></div>
+<div id="tip" hidden></div>
+<dialog id="modal"></dialog>
+<div id="toast" role="status" hidden></div>
+<input id="upload" type="file" hidden>
+<script type="module" src="app.mjs"></script>
+</body></html>
